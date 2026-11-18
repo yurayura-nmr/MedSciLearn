@@ -5,7 +5,7 @@ A workaround for when the automatic **Syringe Wash (Short/Long)** no longer work
 The automatic wash is just *water, then methanol, then drying* (iTC200 manual MAN0560, sections 5.3.5 to 5.3.7). 
 This procedure reproduces that sequence by using the working Syringe Fill routine to load each liquid, expelling it with the plunger controls, and finishing with **Dry Syringe**.
 
-> **Status:** Steps 1 to 6 are tested on our instrument. Step 7 (methanol removal with Dry Syringe only) is still to be confirmed. See [Verification](#verification).
+> **Status:** All steps (1 to 8) are tested on our instrument, including drying the methanol with Dry Syringe only.
 
 ## What you need
 
@@ -49,7 +49,7 @@ This procedure reproduces that sequence by using the working Syringe Fill routin
 ### Drying
 
 7. **Run Dry Syringe.** Methanol is volatile, so the plunger commands do not need to be used to expel it. Click **Dry Syringe** on the *Instrument Controls* tab and follow the on-screen prompts. The washing module pulls a vacuum through the syringe for about 5.8 minutes.
-8. The manual describes this routine as intended for a syringe that has been cleaned manually and left with methanol in it. *(To be confirmed on our instrument.)*
+8. The manual describes this routine as intended for a syringe that has been cleaned manually and left with methanol in it. The result can be checked visually by moving the plunger up and down (**Up** / **Dn** in the *Pipette* control pane).
 
 ## (Optional) Verification
 
