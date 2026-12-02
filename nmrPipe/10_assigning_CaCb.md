@@ -58,7 +58,7 @@ These patterns already tell you something about residue **i-1**:
 | **Both peaks in the lower part of the window and close together (Cα ~58-63 ppm, Cβ ~63-70 ppm)** | **Serine or Threonine** at i-1. See the warning below. |
 
 > **Caution, Ser/Thr: the order can be inverted!**
-> For almost all amino acids the **Cβ is the upper peak** and the **Cα is the lower peak**. For **Ser and Thr** the Cβ (Ser ~63-64 ppm, Thr ~69-70 ppm) is at **higher ppm** than the Cα (Ser ~58 ppm, Thr ~62 ppm). So the Cβ is the **lower** peak, and the two peaks can **swap places** or end up very close together. If you automatically call the lower peak Cα, you will get Ser/Thr wrong. Check the **sign** of the peaks and the typical shift values above. Both peaks also sit in the lower part of the window, which helps you recognize them.
+> For almost all amino acids the **Cβ is the upper peak** and the **Cα is the lower peak**. For **Ser and Thr** the Cβ (Ser ~63-64 ppm, Thr ~69-70 ppm) is at **higher ppm** than the Cα (Ser ~58 ppm, Thr ~62 ppm). So the Cβ is the **lower** peak, and the two peaks can **swap places** or end up very close together. If you automatically call the lower peak Cα, you will get Ser/Thr wrong. 
 
 ### Typical Cβ Shifts (Helpful for a First Guess)
 
