@@ -46,7 +46,6 @@ Clicking an entry in the peak list now takes you to the right <sup>1</sup>H/<sup
 For most residues you will see **two peaks** in the strip: the **Cα** and the **Cβ** of residue i-1.
 
 - **Typical case:** the **Cβ is the upper peak** (lower ppm, ~25-45 ppm) and the **Cα is the lower peak** (higher ppm, ~50-65 ppm).
-- **Signs:** in many CBCAcoNH versions, Cα and Cβ peaks have **opposite signs** (one positive, one negative, shown in different colors). This depends on the pulse program, so check your own spectrum. If they differ in sign, this is a very helpful way to tell them apart.
 
 ### Cases to Recognize (Spin System Hints)
 
